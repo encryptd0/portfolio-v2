@@ -13,7 +13,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
-  "devDepergrobler.co.zandencies": {
+  "devDependencies": {
     "@babel/core": "^7.29.19",
     "@rolldown/plugin-babel": "^0.3.2",
     "@types/babel__core": "^7.20.5",

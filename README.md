@@ -50,5 +50,18 @@ npm run lint     # lint with oxlint
 ## Deployment
 
 The site is fully static, so the production build in `dist/` works on any static
-host (GitHub Pages, Netlify, Cloudflare Pages, etc.) without rewrite rules.
-# portfolio-v2
+host (Netlify, Cloudflare Pages, cPanel, etc.) without rewrite rules.
+
+### GitHub Pages
+
+The workflow in `.github/workflows/deploy.yml` builds the site and deploys
+`dist/` on every push to `main`.
+
+1. In the repository, open **Settings → Pages**.
+2. Under **Build and deployment → Source**, choose **GitHub Actions** (not
+   “Deploy from a branch” — that serves the uncompiled source and gives a blank
+   page).
+3. Push to `main` and wait for the **Deploy to GitHub Pages** workflow to finish.
+
+Asset paths are relative (`base: './'`), and `public/CNAME` publishes the site at
+`rgrobler.co.za`.
